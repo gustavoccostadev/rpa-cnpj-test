@@ -1,0 +1,19 @@
+{
+  "name": "rpa-cnpj-test",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "chalk": "^5.6.2",
+    "chrome-launcher": "^1.2.1",
+    "fast-csv": "^5.0.5",
+    "puppeteer": "^24.29.1"
+  }
+}
